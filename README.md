@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1193-monthly-transactions-i](https://github.com/sanjay9077/leetcode/tree/main/1193-monthly-transactions-i/) | Medium |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/sanjay9077/leetcode/tree/main/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
 | [1661-average-time-of-process-per-machine](https://github.com/sanjay9077/leetcode/tree/main/1661-average-time-of-process-per-machine/) | Easy |
+| [1683-invalid-tweets](https://github.com/sanjay9077/leetcode/tree/main/1683-invalid-tweets/) | Easy |
 | [1693-daily-leads-and-partners](https://github.com/sanjay9077/leetcode/tree/main/1693-daily-leads-and-partners/) | Easy |
 | [1729-find-followers-count](https://github.com/sanjay9077/leetcode/tree/main/1729-find-followers-count/) | Easy |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/sanjay9077/leetcode/tree/main/1741-find-total-time-spent-by-each-employee/) | Easy |
